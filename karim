@@ -6,5 +6,6 @@ ssh -i "devops.pem" ec2-user@ec2-16-171-159-62.eu-north-1.compute.amazonaws.com
  ssh -i "devops.pem" ec2-user@ec2-16-171-159-62.eu-north-1.compute.amazonaws.com
  ssh -i "devops.pem" ec2-user@ec2-16-171-159-62.eu-north-1.compute.amazonaws.com
  ssh -i "devops.pem" ec2-user@ec2-16-171-159-62.eu-north-1.compute.amazonaws.com
- jelani
+ jelani ssh -i "devops.pem" ec2-user@ec2-16-171-159-62.eu-north-1.compute.amazonaws.com
+ hlo ssh -i "devops.pem" ec2-user@ec2-16-171-159-62.eu-north-1.compute.amazonaws.com
 
